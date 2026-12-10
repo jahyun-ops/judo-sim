@@ -1,0 +1,8 @@
+{
+  "name": "유도 기술 × 일상복 시뮬레이터",
+  "description": "도복을 벗고 일상복을 입었을 때 유도 기술이 얼마나 통하는지 확인하는 호신술 교육 시뮬레이터",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
